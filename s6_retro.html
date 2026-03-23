@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;background:#fafafa;padding:20px}
+.retro{max-width:950px;margin:0 auto}
+.retro-header{text-align:center;margin-bottom:20px}
+.retro-header h2{color:#2D3A8C;font-size:22px}
+.retro-header p{color:#888;font-size:13px}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:20px}
+.col{border-radius:12px;padding:15px;min-height:250px}
+.col.good{background:#e0f8f0;border-top:4px solid #00B894}
+.col.improve{background:#fff0e0;border-top:4px solid #FFA502}
+.col.action{background:#f0e6ff;border-top:4px solid #6C5CE7}
+.col h4{margin-bottom:10px;font-size:15px}
+.sticky{background:#fff;border-radius:8px;padding:10px;margin:8px 0;font-size:13px;box-shadow:0 1px 4px rgba(0,0,0,.06);border-left:3px solid transparent}
+.col.good .sticky{border-left-color:#00B894}
+.col.improve .sticky{border-left-color:#FFA502}
+.col.action .sticky{border-left-color:#6C5CE7}
+.velocity{background:#fff;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.06);margin-bottom:15px}
+.velocity h4{color:#2D3A8C;margin-bottom:12px;font-size:15px}
+.bar-chart{display:flex;align-items:flex-end;gap:15px;height:120px}
+.bar{border-radius:6px 6px 0 0;width:80px;text-align:center;color:#fff;font-size:12px;font-weight:bold;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;position:relative}
+.bar .label{position:absolute;bottom:-20px;color:#666;font-size:11px;width:80px}
+.next-sprint{background:linear-gradient(135deg,#6C5CE7,#a29bfe);color:#fff;border-radius:12px;padding:20px}
+.next-sprint h4{margin-bottom:10px;font-size:16px}
+.ns-items{display:flex;gap:10px;flex-wrap:wrap}
+.ns-item{background:rgba(255,255,255,.15);border-radius:8px;padding:8px 14px;font-size:13px}
+.sprint-tag{position:fixed;top:10px;right:10px;background:#FD79A8;color:#fff;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold;z-index:99}
+</style></head><body>
+<div class="sprint-tag">🔄 Sprint 2 — Retrospective</div>
+<div class="retro">
+<div class="retro-header"><h2>🔄 Sprint 2 Retrospective</h2><p>What went well · What to improve · Action items</p></div>
+<div class="board">
+<div class="col good"><h4>😊 Went Well</h4>
+<div class="sticky">✅ Cart feature delivered on time</div>
+<div class="sticky">✅ Good test coverage (90%)</div>
+<div class="sticky">✅ Team collaboration improved</div>
+<div class="sticky">✅ Daily standups were focused</div></div>
+<div class="col improve"><h4>⚠️ To Improve</h4>
+<div class="sticky">⚠️ Mobile testing started too late</div>
+<div class="sticky">⚠️ Bug in cart total — need more edge cases</div>
+<div class="sticky">⚠️ Design specs were ambiguous</div>
+<div class="sticky">⚠️ Deployment took 3 hours manually</div></div>
+<div class="col action"><h4>🎯 Action Items</h4>
+<div class="sticky">📌 Add mobile test suite from Sprint 3</div>
+<div class="sticky">📌 Set up CI/CD pipeline (auto deploy)</div>
+<div class="sticky">📌 Create design review checklist</div>
+<div class="sticky">📌 Add edge case tests for payments</div></div>
+</div>
+<div class="velocity"><h4>📊 Velocity Trend</h4>
+<div class="bar-chart">
+<div class="bar" style="height:60px;background:#48DBFB">18 SP<span class="label">Sprint 1</span></div>
+<div class="bar" style="height:80px;background:#6C5CE7">24 SP<span class="label">Sprint 2</span></div>
+<div class="bar" style="height:95px;background:#00B894;border:2px dashed #fff">28 SP<span class="label">Sprint 3 →</span></div>
+</div></div>
+<div class="next-sprint"><h4>🚀 Sprint 3 Goals</h4>
+<div class="ns-items">
+<div class="ns-item">💳 Checkout & Payment</div>
+<div class="ns-item">👤 User Accounts</div>
+<div class="ns-item">📱 Mobile Fix</div>
+<div class="ns-item">🔄 CI/CD Setup</div>
+<div class="ns-item">📖 Book Preview</div>
+</div></div></div>
+</body></html>

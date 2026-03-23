@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;background:#1a1a2e}
+.header{background:#16213e;color:#fff;padding:10px 25px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.header h2{font-size:16px;color:#48DBFB}
+.content{padding:20px 25px;color:#ddd}
+.bug-report{background:#2a2a4a;border-radius:12px;padding:20px;margin-bottom:15px;border-left:4px solid #FF6B6B}
+.bug-report h3{color:#FF6B6B;margin-bottom:8px;font-size:16px}
+.bug-report .detail{font-size:13px;color:#aaa;line-height:1.8}
+.bug-report .tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;margin-right:5px}
+.critical{background:#FF6B6B;color:#fff}
+.medium{background:#FFA502;color:#fff}
+.low{background:#48DBFB;color:#fff}
+.fixed{background:#00B894;color:#fff}
+.test-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}
+.test-card{background:#2a2a4a;border-radius:10px;padding:15px}
+.test-card h4{color:#48DBFB;margin-bottom:8px;font-size:14px}
+.test-item{display:flex;justify-content:space-between;padding:5px 0;font-size:12px;border-bottom:1px solid #333}
+.pass{color:#00B894}
+.fail{color:#FF6B6B}
+.stats{display:flex;gap:20px;margin:15px 0}
+.stat{background:#2a2a4a;border-radius:10px;padding:15px;text-align:center;flex:1}
+.stat .num{font-size:28px;font-weight:bold;display:block}
+.stat .label{font-size:11px;color:#888;margin-top:3px}
+.sprint-tag{position:fixed;top:10px;right:10px;background:#FF6B6B;color:#fff;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold;z-index:99}
+</style></head><body>
+<div class="sprint-tag">🧪 Sprint 2 — Testing</div>
+<div class="header"><h2>🧪 BookHaven — Test Dashboard</h2><span>Sprint 2 | QA Report</span></div>
+<div class="content">
+<div class="stats">
+<div class="stat"><span class="num" style="color:#00B894">38</span><span class="label">Tests Passed ✅</span></div>
+<div class="stat"><span class="num" style="color:#FF6B6B">3</span><span class="label">Bugs Found 🐛</span></div>
+<div class="stat"><span class="num" style="color:#FFA502">1</span><span class="label">In Progress 🔧</span></div>
+<div class="stat"><span class="num" style="color:#48DBFB">42</span><span class="label">Total Cases</span></div>
+</div>
+<div class="bug-report"><h3>🐛 BUG-001: Cart total shows $0.00</h3>
+<div class="detail"><span class="tag critical">Critical</span> <span class="tag fixed">Fixed ✅</span><br>When adding 3+ items, cart total resets to $0.00<br>Root cause: integer overflow in price calculation<br>Fixed by: switching to decimal type</div></div>
+<div class="bug-report"><h3>🐛 BUG-002: Search returns empty for "fiction"</h3>
+<div class="detail"><span class="tag medium">Medium</span> <span class="tag fixed">Fixed ✅</span><br>Category search was case-sensitive<br>Fixed by: adding .toLowerCase() to query</div></div>
+<div class="bug-report"><h3>🐛 BUG-003: Mobile layout breaks at 375px</h3>
+<div class="detail"><span class="tag low">Low</span> <span class="tag" style="background:#FFA502;color:#fff">In Progress</span><br>Sidebar overlaps book grid on iPhone SE<br>Assigned to: Frontend team</div></div>
+<div class="test-grid">
+<div class="test-card"><h4>🛒 Cart Tests</h4>
+<div class="test-item"><span>Add single item</span><span class="pass">✅ Pass</span></div>
+<div class="test-item"><span>Remove item</span><span class="pass">✅ Pass</span></div>
+<div class="test-item"><span>Update quantity</span><span class="pass">✅ Pass</span></div>
+<div class="test-item"><span>Cart total (3+ items)</span><span class="pass">✅ Fixed</span></div>
+</div>
+<div class="test-card"><h4>🔍 Search Tests</h4>
+<div class="test-item"><span>Search by title</span><span class="pass">✅ Pass</span></div>
+<div class="test-item"><span>Search by author</span><span class="pass">✅ Pass</span></div>
+<div class="test-item"><span>Category filter</span><span class="pass">✅ Fixed</span></div>
+<div class="test-item"><span>Empty results page</span><span class="pass">✅ Pass</span></div>
+</div></div></div>
+</body></html>
